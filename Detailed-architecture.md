@@ -16,29 +16,39 @@ More information on conventions in terms of names and structuring of projects in
 ## Directory general structure
 
 ```bash
-@fuse/ #fuse template shared modules, components, utilities, pipes,
-directives, styles
-@ice/ #new shared modules, containers, components, styles, utilities,
-pipes, directives, services, etc
-app/
-# the main module
-|-- root/
-# the authentication module
-|-- auth/
-# the section module contains main components
-|-- section/
-|----guards/
-|----section-wrapper/
-|------section-detail/
-|--------section-detail-tab/
-|------section-home/
-# Every main component defines:
-<component>-routing.module.ts
-<component>.component.html
-<component>.component.ts
-<component>.component.spec.ts
-<component>.component.module.ts
-# And section, section-detail, section-home defines:
-<component>.sandbox.ts
+|- @shared/ #new shared modules, containers, components, styles, utilities,
+|- pipes, directives, services, etc
+|- app/
+   |-- root/ # main module
+   |-- feature/ # feature module
+        |-- feature.module.ts
+        |-- feature.routing.module.ts
+        |-- store/
+             |-- actions/
+                   |-- feature-x.actions.ts
+                   |-- index.ts
+             |-- effects/
+                   |-- feature-x.effects.ts
+                   |-- index.ts
+             |-- reducers/
+                   |-- feature-x.reducer.ts
+                   |-- index.ts
+             |-- selectors/
+                   |-- feature-x.selector.ts
+                   |-- index.ts
+             |-- state/
+                   |-- feature-x.state.ts
+                   |-- index.ts
+             |-- index.ts
+        |-- sandbox/ # abstraction layer for ngrx logic
+             |-- feature.sandbox.ts
+        |-- guards/  # optional route guards
+             |-- guard-x.guard.ts
+             |-- index.ts
+        |-- containers/ # module main component container(s)
+              |-- feature.component.ts
+        |-- components/ # dumb component(s)
+              |-- component-a/
+                    |-- component-a.component.ts       
 ```
 

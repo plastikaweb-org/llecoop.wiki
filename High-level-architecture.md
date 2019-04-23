@@ -43,8 +43,7 @@ State refers to an object that contains the data structure of the application. A
 ### Immutability
 
 Objects in javascript have values by reference (in memory). Therefore any change will be made through a pure function in which the reference of the object changes to a new one completely. The old object will go to the garbage collector. Mutation of data is difficult to debug and test, and the detection of changes in angular will not work predictably if the data is not immutable.
-
-[https://benmccormick.org/2016/06/04/what-are-mutable-and-immutable-data-structures-2](What are mutable and immutable data structures?)
+More info at [https://benmccormick.org/2016/06/04/what-are-mutable-and-immutable-data-structures-2](What are mutable and immutable data structures?).
 
 ### State types
 

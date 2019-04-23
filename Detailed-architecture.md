@@ -61,3 +61,6 @@ More information on conventions in terms of names and structuring of projects in
                     |-- component-a.component.ts       
 ```
 
+## Links:
+- [Angular architecture patterns – Detailed project architecture](https://netmedia.io/dev/angular-architecture-patterns-detailed-project-architecture_5619)
+- [Angular architecture patterns – Additional application features](https://netmedia.io/dev/angular-architecture-patterns-additional-application-features_5670)

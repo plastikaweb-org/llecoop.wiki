@@ -15,7 +15,8 @@ More information on conventions in terms of names and structuring of projects in
 
 ## Directory general structure
 
-`@fuse/ #fuse template shared modules, components, utilities, pipes,
+```bash
+@fuse/ #fuse template shared modules, components, utilities, pipes,
 directives, styles
 @ice/ #new shared modules, containers, components, styles, utilities,
 pipes, directives, services, etc
@@ -38,5 +39,6 @@ app/
 <component>.component.spec.ts
 <component>.component.module.ts
 # And section, section-detail, section-home defines:
-<component>.sandbox.ts`
+<component>.sandbox.ts
+```
 

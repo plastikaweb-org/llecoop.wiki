@@ -2,7 +2,7 @@
 
 Container modules easily coupled / uncoupled and defined by functionality. This also facilitates the testing and division of tasks between collaborators.
 
-
+![octr-architecture-a](https://user-images.githubusercontent.com/5324001/56576118-d6e8f780-65c7-11e9-8e62-7a187b103abb.png)
 
 We will define different types of modules according to their objectives:
 

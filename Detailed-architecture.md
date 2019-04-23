@@ -16,13 +16,14 @@ More information on conventions in terms of names and structuring of projects in
 ## Directory general structure
 
 ```bash
-|- @shared/ #new shared modules, containers, components, styles, utilities,
-|- pipes, directives, services, etc
+|- @shared/ #shared modules, containers, components, styles, utilities, pipes, directives, services, etc
 |- app/
-   |-- root/ # main module
+   |-- root/ # main module (it should have a similar structure)
+
    |-- feature/ # feature module
         |-- feature.module.ts
         |-- feature.routing.module.ts
+
         |-- store/
              |-- actions/
                    |-- feature-x.actions.ts
@@ -40,13 +41,21 @@ More information on conventions in terms of names and structuring of projects in
                    |-- feature-x.state.ts
                    |-- index.ts
              |-- index.ts
+
         |-- sandbox/ # abstraction layer for ngrx logic
              |-- feature.sandbox.ts
+
         |-- guards/  # optional route guards
              |-- guard-x.guard.ts
              |-- index.ts
+
+        |-- services/  # optional services (just related to the present module)
+             |-- service-x.service.ts
+             |-- index.ts
+
         |-- containers/ # module main component container(s)
               |-- feature.component.ts
+
         |-- components/ # dumb component(s)
               |-- component-a/
                     |-- component-a.component.ts       

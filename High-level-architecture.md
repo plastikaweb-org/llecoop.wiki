@@ -70,3 +70,6 @@ We should not inject in the dependency components, services or the store object.
 Our modules should be concerned only with the presentation of data and not with the data logic. See the advantages of this design in "Advantages of the dumb components".
 
 The smart components are in contact with the state of the application but they do not manage it. They will have access to an abstraction layer that will behave like a mediator / facade (called in our case sandbox), exposing an API, coordinating in this way the communication between multiple components of a module and the core of the application.
+
+## Links:
+- [Angular architecture patterns – High level project architecture](https://netmedia.io/dev/angular-architecture-patterns-high-level-project-architecture_5589)
